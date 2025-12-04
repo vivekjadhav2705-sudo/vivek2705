@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Page</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    .toc a { display: block; margin-bottom: 5px; }
+    table, td, th { border: 1px solid #ccc; border-collapse: collapse; padding: 6px; }
+    img { max-width: 300px; display: block; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<h2>Table of Contents</h2>
+<div class="toc">
+  <a href="#table">Content Table</a>
+  <a href="#image">Image</a>
+  <a href="#google">Google Search</a>
+</div>
+
+<h3 id="table">Content Table</h3>
+<table>
+  <tr><th>#</th><th>Name</th><th>Status</th></tr>
+  <tr><td>1</td><td>Item A</td><td>OK</td></tr>
+  <tr><td>2</td><td>Item B</td><td>Pending</td></tr>
+</table>
+
+<h3 id="image">Image</h3>
+<img src="https://via.placeholder.com/300" alt="Example Image">
+
+<h3 id="google">Google Search</h3>
+<form action="https://www.google.com/search" method="GET" target="_blank">
+  <input type="text" name="q" placeholder="Search Google">
+  <button type="submit">Search</button>
+</form>
+
+</body>
+</html>
